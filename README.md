@@ -8,6 +8,12 @@ I'm a Computer Science student at the University of Utah with a minor in Busines
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
 ![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 
+### Data Science & Machine Learning
+**Data Science:** Pandas, NumPy, scikit-learn  
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+
 Currently learning: `React`, `TypeScript`, `Node.js`, and `Next.js`.
 
 ## 🚀 Projects
