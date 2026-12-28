@@ -7,6 +7,22 @@ I'd never written a line of code before college. Now I'm a CS senior at the Univ
 - 🤝 **Also:** mentoring CS students as a UCBPC Ambassador
 - 🔍 **Looking for:** product and software roles starting after May 2027
 
-**I work with:** Python, Java, C#, C++, TypeScript, SQL, React, Spring Boot, Docker, Figma
+### 🛠️ What I work with
 
-[LinkedIn](https://linkedin.com/in/mahika-acharya) · [Email](mailto:mahika.s.acharya@gmail.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+
+### 📬 Say hi
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://linkedin.com/in/mahika-acharya)
+[![Email](https://img.shields.io/badge/Email-7B4B94?style=flat&logo=gmail&logoColor=white)](mailto:mahika.s.acharya@gmail.com)
