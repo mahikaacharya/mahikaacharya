@@ -1,39 +1,12 @@
-# 👋 Hi, I'm Mahika Acharya!
+# Hey, I'm Mahika 👋
 
-I'm a Computer Science student at the University of Utah with a minor in Business, passionate about using technology to solve meaningful problems. My main interests lie in AI & ML, software development, and data-driven decision making. I'm always experimenting with new tools, learning new frameworks, and working on projects that help me grow as a developer!
+I'd never written a line of code before college. Now I'm a CS senior at the University of Utah, working where product and engineering meet: figuring out what people actually need, then helping build it.
 
-## 🛠️ Tech Stack
+- 💼 **Now:** Business Information Analyst Intern at Zions Bancorporation, writing PRDs, prototyping demos, and building full-stack features
+- 🎓 **Studying:** Computer Science, with a minor in FinTech and Business
+- 🤝 **Also:** mentoring CS students as a UCBPC Ambassador
+- 🔍 **Looking for:** product and software roles starting after May 2027
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+**I work with:** Python, Java, C#, C++, TypeScript, SQL, React, Spring Boot, Docker, Figma
 
-### Data Science & Machine Learning
-**Data Science:** Pandas, NumPy, scikit-learn  
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-
-Currently learning: `React`, `TypeScript`, `Node.js`, and `Next.js`.
-
-## 🚀 Projects
-
-## 🌱 Interests & Extracurriculars
-
-- Student Ambassador for the Utah Center for Broadening Participation in Computing (UCBPC)
-- Adobe Creative Campus Ambassador
-- Enjoy creating content, mentoring high school students in tech, and hosting panels about CS and   diversity
-- Passionate about social impact tech, creative AI tools, and making computing accessible to all
-
-## 📬 Contact Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahika-acharya)  
-📫 mahika.s.acharya@gmail.com
-
-## 🌍 Open Source Contributions
-
-While I’m still exploring open-source, I’m actively looking for beginner-friendly repositories to contribute to. If you have suggestions, [let’s connect](https://linkedin.com/in/mahika-acharya)!
-
----
-
-Thank you for stopping by!
+[LinkedIn](https://linkedin.com/in/mahika-acharya) · [Email](mailto:mahika.s.acharya@gmail.com)
