@@ -23,7 +23,6 @@ I'd never written a line of code before college. Now I'm a CS senior at the Univ
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
-### 📬 Say hi
-
+### 📬 Let's connect!
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://linkedin.com/in/mahika-acharya)
 [![Email](https://img.shields.io/badge/Email-7B4B94?style=flat&logo=gmail&logoColor=white)](mailto:mahika.s.acharya@gmail.com)
